@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 140" width="100%" height="100%">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 7 5 L 0 8.5 z" fill="#8892B0" />
+    </marker>
+    <linearGradient id="grad-io" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D3139" />
+      <stop offset="100%" stop-color="#1E222A" />
+    </linearGradient>
+    <linearGradient id="grad-token" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1F4E5B" />
+      <stop offset="100%" stop-color="#11303B" />
+    </linearGradient>
+    <linearGradient id="grad-valid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F3B78" />
+      <stop offset="100%" stop-color="#30234C" />
+    </linearGradient>
+    <linearGradient id="grad-postfix" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E6F40" />
+      <stop offset="100%" stop-color="#1B4426" />
+    </linearGradient>
+    <linearGradient id="grad-eval" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7B1FA2" />
+      <stop offset="100%" stop-color="#4A148C" />
+    </linearGradient>
+    <linearGradient id="grad-utils" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A0522D" />
+      <stop offset="100%" stop-color="#5E301B" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .title { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #FFFFFF; font-weight: 600; }
+    .subtitle { font-family: ui-monospace, monospace; font-size: 9px; fill: #A5B4FC; }
+    .io-text { font-family: ui-monospace, monospace; font-size: 9.5px; fill: #E0E6ED; }
+  </style>
+
+  <!-- Box 1: Entrada -->
+  <rect x="10" y="35" width="100" height="60" rx="8" fill="url(#grad-io)" stroke="#4B5263" stroke-width="1.5" />
+  <text x="60" y="55" class="title" text-anchor="middle">Entrada</text>
+  <text x="60" y="75" class="io-text" text-anchor="middle">"(2+3)*5"</text>
+
+  <!-- Arrow 1 -->
+  <line x1="110" y1="65" x2="132" y2="65" stroke="#8892B0" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 2: Tokenizador -->
+  <rect x="138" y="35" width="105" height="60" rx="8" fill="url(#grad-token)" stroke="#267085" stroke-width="1.5" />
+  <text x="190.5" y="55" class="title" text-anchor="middle">Tokenizador</text>
+  <text x="190.5" y="75" class="subtitle" text-anchor="middle">tokenizer.pl</text>
+
+  <!-- Arrow 2 -->
+  <line x1="243" y1="65" x2="265" y2="65" stroke="#8892B0" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 3: Validador -->
+  <rect x="271" y="35" width="105" height="60" rx="8" fill="url(#grad-valid)" stroke="#745AA6" stroke-width="1.5" />
+  <text x="323.5" y="55" class="title" text-anchor="middle">Validador</text>
+  <text x="323.5" y="75" class="subtitle" text-anchor="middle">validator.pl</text>
+
+  <!-- Arrow 3 -->
+  <line x1="376" y1="65" x2="398" y2="65" stroke="#8892B0" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 4: Shunting-Yard -->
+  <rect x="404" y="35" width="110" height="60" rx="8" fill="url(#grad-postfix)" stroke="#419E5C" stroke-width="1.5" />
+  <text x="459" y="55" class="title" text-anchor="middle">Shunting-Yard</text>
+  <text x="459" y="75" class="subtitle" text-anchor="middle">postfix.pl</text>
+
+  <!-- Arrow 4 -->
+  <line x1="514" y1="65" x2="536" y2="65" stroke="#8892B0" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 5: Evaluador -->
+  <rect x="542" y="35" width="105" height="60" rx="8" fill="url(#grad-eval)" stroke="#AB47BC" stroke-width="1.5" />
+  <text x="594.5" y="55" class="title" text-anchor="middle">Evaluador</text>
+  <text x="594.5" y="75" class="subtitle" text-anchor="middle">evaluator.pl</text>
+
+  <!-- Arrow 5 -->
+  <line x1="647" y1="65" x2="669" y2="65" stroke="#8892B0" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 6: Formateador -->
+  <rect x="675" y="35" width="105" height="60" rx="8" fill="url(#grad-utils)" stroke="#CD853F" stroke-width="1.5" />
+  <text x="727.5" y="55" class="title" text-anchor="middle">Formateador</text>
+  <text x="727.5" y="75" class="subtitle" text-anchor="middle">utils.pl</text>
+
+  <!-- Arrow 6 -->
+  <line x1="780" y1="65" x2="802" y2="65" stroke="#8892B0" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 7: Resultado -->
+  <rect x="808" y="35" width="62" height="60" rx="8" fill="url(#grad-io)" stroke="#4B5263" stroke-width="1.5" />
+  <text x="839" y="55" class="title" text-anchor="middle">Resultado</text>
+  <text x="839" y="75" class="io-text" text-anchor="middle">25</text>
+</svg>
